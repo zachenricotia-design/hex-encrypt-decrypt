@@ -1,9 +1,14 @@
 from pathlib import Path
 
 def hexdecrypt(f):
+    # map to convert A-F into decimal
     convert = {'A':10, 'B':11, 'C':12, 'D':13, 'E':14, 'F':15}
-    contents = f.read().replace(" ","")
+
+    # contents of the encryption should be uppercase
+    contents = f.read().replace(" ","").upper() # remove any whitespace
     decrypted = ""
+
+    # check two characters each (must lie within the scope of numerical to A-F)
     try:
         for i in range(0,len(contents),2):
             decimal = 0
@@ -15,7 +20,7 @@ def hexdecrypt(f):
     except:
         print("Invalid characters encountered") 
 
-    Path("retrieveKey.txt").touch()
+    Path("retrieveKey.txt").touch() # set a txt file to store key
     with open("retrieveKey.txt", "w", encoding="UTF-8") as file:
         try:
             file.write(decrypted)
