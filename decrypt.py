@@ -29,7 +29,7 @@ def hexdecrypt(f):
     with open("retrieveKey.txt", "w", encoding="UTF-8") as file:
         try:
             file.write(decrypted)
-            print("Key retrieved")
+            print("Key retrieved successfully")
         except:
             print("Cannot retrieve key")
 
