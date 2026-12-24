@@ -1,4 +1,5 @@
 import getpass
+import time
 from pathlib import Path
 
 # Converts string or key to hex
@@ -9,6 +10,10 @@ def hexEncrypt(s):
 if __name__ == "__main__":
     # good practice to hide secret info
     stringpass = getpass.getpass("Enter a string to encrypt: ")
+
+    # add sleep effect
+    print("Encrypting text.................")
+    time.sleep(2.99)
 
     # set up txt file to store encrypted string
     Path("encKey.txt").touch()

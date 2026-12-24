@@ -1,4 +1,5 @@
 from pathlib import Path
+import time
 
 def hexdecrypt(f):
     # map to convert A-F into decimal
@@ -7,6 +8,10 @@ def hexdecrypt(f):
     # contents of the encryption should be uppercase
     contents = f.read().replace(" ","").upper() # remove any whitespace
     decrypted = ""
+
+    # add sleep effect 
+    print("Decrypting key.....................")
+    time.sleep(2.99)
 
     # check two characters each (must lie within the scope of numerical to A-F)
     try:
