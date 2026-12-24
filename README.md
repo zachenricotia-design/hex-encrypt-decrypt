@@ -14,7 +14,9 @@ To encrypt run
 $ python3 encrypt.py
 ```
 The program will prompt you the following
-```Enter a string to encrypt: ```
+```
+Enter a string to encrypt: 
+```
 This program uses blind typing. It is a good practice to hide secrets.
 
 To decrypt run
